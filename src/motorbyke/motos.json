@@ -1,0 +1,1803 @@
+[
+    {
+        "id": 1,
+        "nombre": "FZ 3.0",
+        "modelo": "FZ 3.0",
+        "anio": "2026",
+        "precio": "11.700.000",
+        "imgportada": "/img/FZ15/portada.jpg",
+        "imgmoto": "/img/FZ15/colors/fz15v3_darkgray.png",
+        "cilindraje": "149 cc",
+        "peso": "137 kg",
+        "potencia": "13 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "149 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "137 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1045mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2020mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color": "negro",
+                "codigo": "#000000",
+                "imagen": "/img/FZ15/colors/fz15v3_negra.png"
+            },
+            {
+                "color": "azul",
+                "codigo": "#112A4A",
+                "imagen": "/img/FZ15/colors/fz15ve_azul.png"
+            },
+            {
+                "color": "gris",
+                "codigo": "#b7b7b7",
+                "imagen": "/img/FZ15/colors/fz15v3_darkgray.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/FZ15/toma-de-aire.jpg",
+                "title": "MENOS EMISIONES",
+                "description": "Esta norma es un estándar internacional que evalúa las emisiones de gases de los vehículos en movimiento. Este procedimiento fue desarrollado para reducir la contaminación de los vehículos automotores. La FZ VERSION 3.0 es más amigable con el medio ambiente."
+            },
+            {
+                "image": "/img/FZ15/sensor.jpg",
+                "title": "BLUE CORE",
+                "description": "Los motores Yamaha con BLUE CORE incorporan novedades energéticas, reduciendo el consumo de combustible y las emisiones contaminantes."
+            },
+            {
+                "image": "/img/FZ15/bluecore.jpg",
+                "title": "Fuel injection",
+                "description": "Sistema electrónico que suministra de manera precisa, el combustible que requiere el motor, según sus necesidades, esto permite: Un consumo eficiente del combustible. Buena respuesta al acelerar. Emisiones más limpias. Fácil encendido. Mínimo mantenimiento. Buen funcionamiento, en cualquier lugar del país."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "nombre": "Crypton Fi",
+        "modelo": "Crypton Fi",
+        "anio": "2026",
+        "precio": "8.400.000",
+        "imgportada": "/img/Crypton Fi/portada.jpg",
+        "imgmoto": "/img/Crypton Fi/colors/crypton_2025_negra.png",
+        "cilindraje": "114 cc",
+        "peso": "96 kg",
+        "potencia": "8.6 Hp a 7000 rpm",
+        "torque": "9.5 Nm a 5500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "114 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "96 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1075mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1940mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color": "negro",
+                "codigo": "#000000",
+                "imagen": "/img/Crypton Fi/colors/crypton_2025_negra.png"
+            },
+            {
+                "color": "azul",
+                "codigo": "#112A4A",
+                "imagen": "/img/Crypton Fi/colors/crypton_2025_negraAzul.png"
+            },
+            {
+                "color": "verde",
+                "codigo": "#006400",
+                "imagen": "/img/Crypton Fi/colors/crypton_2025_verde.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/Crypton Fi/rines-1.jpg",
+                "title": "Rines de aleación",
+                "description": "Sus nuevos rines de aleación de aluminio son más livianos y proveen un manejo ágil."
+            },
+            {
+                "image": "/img/Crypton Fi/tablero-cryptonFI.jpg",
+                "title": "TABLERO CON INDICADOR DE MARCHA",
+                "description": "La Crypton FI viene con un nuevo diseño de tablero, el cual facilita la lectura, e incluye un indicador de marcha engranada."
+            },
+            {
+                "image": "/img/Crypton Fi/euro3.jpg",
+                "title": "FUEL INJECTION",
+                "description": "Este sistema electrónico suministra de manera precisa el combustible que requiere el motor según sus necesidades. Produce un consumo eficiente del combustible, buena respuesta al acelerar, emisiones más limpias, fácil encendido, mínimo mantenimiento y un funcionamiento consistente en cualquier altura."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "nombre": "Aerox 155",
+        "modelo": "Aerox 155",
+        "anio": "2026",
+        "precio": "12.700.000",
+        "imgportada": "/img/Aerox/portada.jpg",
+        "imgmoto": "/img/Aerox/colors/Aerox155_gris-1.png",
+        "cilindraje": "155 cc",
+        "peso": "124 kg",
+        "potencia": "15 Hp a 8000 rpm",
+        "torque": "13.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "155 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "96 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1150mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1980mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color": "negro",
+                "codigo": "#000000",
+                "imagen": "/img/Aerox/colors/Aerox155_negra-2.png"
+            },
+            {
+                "color": "neon",
+                "codigo": "#8900ff",
+                "imagen": "/img/Aerox/colors/Aerox155_neon.png"
+            },
+            {
+                "color": "gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/Aerox/colors/Aerox155_gris-1.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/Aerox/Yamaha_AEROX_caracteristica1-e1739464429412.jpg",
+                "title": "Diseño Deportivo",
+                "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica2-e1739464362604.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica5-e1739464405440.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica6-e1739464416719.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "nombre": "NMAX CONNECTED",
+        "modelo": "NMAX CONNECTED",
+        "anio": "2026",
+        "precio": "16.100.000",
+        "imgportada": "/img/NMAX Connected/portada.jpg",
+        "imgmoto": "/img/NMAX Connected/colors/nmax_negra-1.png",
+        "cilindraje": "155 cc",
+        "peso": "131 kg",
+        "potencia": "15 Hp a 8000 rpm",
+        "torque": "13.9 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "155 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "131 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1160mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1955mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/NMAX Connected/colors/nmax_darkgray.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/NMAX Connected/colors/nmax_negra-1.png"
+            },
+            {
+                "color":"plata",
+                "codigo": "#c0c0c0",
+                "imagen": "/img/NMAX Connected/colors/nmax_plata-1.png"
+            },
+            {
+                "color":"verde",
+                "codigo": "#00FF00",
+                "imagen": "/img/NMAX Connected/colors/nmax_verde-1.png "
+            }
+        ],
+            
+        "data": [
+            {
+                "image": "/img/NMAX Connected/start_stop.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX Connected ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "nombre": "Xmax 300",
+        "modelo": "Xmax 300",
+        "anio": "2026",
+        "precio": "34.000.000",
+        "imgportada": "/img/XMAX/portada.jpg",
+        "imgmoto": "/img/XMAX/colors/xmax_redish_2025.png",
+        "cilindraje": "292 cc",
+        "peso": "181 kg",
+        "potencia": "28 Hp a 7250 rpm",
+        "torque": "29 Nm a 5750 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "292 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "181 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1410mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2180mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"redish",
+                "codigo": "#964B00",
+                "imagen": "/img/XMAX/colors/xmax_redish_2025.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/XMAX/colors/xmax_negra_2025.png"
+            },
+            {
+                "color":"gris",
+                "codigo": "#808080",
+                "imagen": "/img/XMAX/colors/xmax_gris_2025.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/XMAX/xmax2024_caracteristicas-2.jpg",
+                "title": "Maxi Scooter",
+                "description": "La XMAX es una maxi scooter diseñada para ofrecer comodidad y rendimiento en viajes largos."
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "nombre": "Tmax TechMax",
+        "modelo": "Tmax TechMax",
+        "anio": "2026",
+        "precio": "75.000.000",
+        "imgportada": "/img/T-MAX Tech Max/portada.png",
+        "imgmoto": "/img/T-MAX Tech Max/colors/tmax_2023_verde.png",
+        "cilindraje": "562 cc",
+        "peso": "220 kg",
+        "potencia": "47 Hp a 6750 rpm",
+        "torque": "53 Nm a 5250 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "562 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "220 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1415mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2195mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"verde",
+                "codigo": "#000000",
+                "imagen": "/img/T-MAX Tech Max/colors/tmax_2023_verde.png"   
+            },
+            {
+                "color":"negro",
+                "codigo": "#013220",
+                "imagen": "/img/T-MAX Tech Max/colors/tmax_2023_negra.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/T-MAX Tech Max/tmax_tech_max_galley_9.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La T-MAX Tech Max es la máxima expresión de tecnología y rendimiento en scooters."
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "nombre": "FZ25",
+        "modelo": "FZ25",
+        "anio": "2026",
+        "precio": "14.700.000",
+        "imgportada": "/img/FZ25/bannerfz25_2024_2.jpg",
+        "imgmoto": "/img/FZ25/colors/fz25_azul.png",
+        "cilindraje": "249 cc",
+        "peso": "149 kg",
+        "potencia": "20.6 Hp a 8000 rpm",
+        "torque": "20.1 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire y aceite",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "249 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "149 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1075mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2010mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/FZ25/colors/fz25_azul.png"
+            }, 
+            {
+                "color":"verde",
+                "codigo": "#013220",
+                "imagen": "/img/FZ25/colors/fz25_verde.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/FZ25/colors/fz25_negra-1.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/FZ25/bannercaracteristicafz25.jpg",
+                "title": "Potencia y Estilo",
+                "description": "La FZ25 combina un diseño agresivo con un motor potente para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/FZ25/carac_fz25_1.jpg",
+                "title": "Potencia y Estilo",
+                "description": "La FZ25 combina un diseño agresivo con un motor potente para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "nombre": "YCZ 110",
+        "modelo": "YCZ 110",
+        "anio": "2026",
+        "precio": "6.800.000",
+        "imgportada": "/img/YCZ 110/portada.jpg",
+        "imgmoto": "/img/YCZ 110/colors/ycz_gris.png",
+        "cilindraje": "110 cc",
+        "peso": "96 kg",
+        "potencia": "7.5 Hp a 7500 rpm",
+        "torque": "8.2 Nm a 5000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "110 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "96 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1045mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2020mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/YCZ 110/colors/ycz_gris.png"
+            },
+            {
+                "color":"rojo oscuro",
+                "codigo": "#8B0000",
+                "imagen": "/img/YCZ 110/colors/ycz_negra_roja.png"
+            },
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/YCZ 110/colors/ycz_negraAzul.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/YCZ 110/frenado.jpg",
+                "title": "Eficiencia Urbana",
+                "description": "La YCZ 110 es ideal para la ciudad, con un consumo eficiente de combustible y un diseño compacto."
+            },
+            {
+                "image": "/img/YCZ 110/euro3.jpg",
+                "title": "Eficiencia Urbana",
+                "description": "La YCZ 110 es ideal para la ciudad, con un consumo eficiente de combustible y un diseño compacto."
+            },
+            {
+                "image": "/img/YCZ 110/iluminacion-1.jpg",
+                "title": "Eficiencia Urbana",
+                "description": "La YCZ 110 es ideal para la ciudad, con un consumo eficiente de combustible y un diseño compacto."
+            },
+            {
+                "image": "/img/YCZ 110/economia.jpg",
+                "title": "Eficiencia Urbana",
+                "description": "La YCZ 110 es ideal para la ciudad, con un consumo eficiente de combustible y un diseño compacto."
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "nombre": "YBRZ",
+        "modelo": "YBRZ",
+        "anio": "2026",
+        "precio": "8.400.000",
+        "imgportada": "/img/YBR-Z 125/portada.png",
+        "imgmoto": "/img/YBR-Z 125/colors/TACH3522-e1739476070652.png",
+        "cilindraje": "124 cc",
+        "peso": "120 kg",
+        "potencia": "10.5 Hp a 8000 rpm",
+        "torque": "9.6 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "124 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "120 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1970mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/YBR-Z 125/colors/TACH3481-e1739476008203.png"
+            },
+            {
+                "color":"gris",
+                "codigo": "#808080",
+                "imagen": "/img/YBR-Z 125/colors/TACH3522-e1739476070652.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/YBRZ125/estilo-joven.jpg",
+                "title": "Estilo Joven",
+                "description": "La YBR-Z 125 combina un diseño moderno con un rendimiento ágil para los jóvenes urbanos."
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "nombre": "SZRR 150",
+        "modelo": "SZRR 150",
+        "anio": "2026",
+        "precio": "9.700.000",
+        "imgportada": "/img/SZRR 150/miniSZRR_banner.jpg",
+        "imgmoto": "/img/SZRR 150/colors/szrr_darkgray.png",
+        "cilindraje": "150 cc",
+        "peso": "130 kg",
+        "potencia": "12.5 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "150 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "130 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1970mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#808080",
+                "imagen": "/img/SZRR 150/colors/szrr_darkgray.png"
+            },
+            {
+                "color":"blaco",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/SZRR 150/colors/szrrtemp.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/SZRR 150/colors/szrr_negra.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/SZRR 150/Generalidades-40.jpg",
+                "title": "Deportividad",
+                "description": "La SZRR 150 ofrece un diseño deportivo y un rendimiento ágil para los amantes de la velocidad."
+            },
+            {
+                "image": "/img/SZRR 150/YAMAHA-SZ-GR7944-2.jpg",
+                "title": "Deportividad",
+                "description": "La SZRR 150 ofrece un diseño deportivo y un rendimiento ágil para los amantes de la velocidad."
+            },
+            {
+                "image": "/img/SZRR 150/YAMAHA-SZ-GR8006.jpg",
+                "title": "Deportividad",
+                "description": "La SZRR 150 ofrece un diseño deportivo y un rendimiento ágil para los amantes de la velocidad."
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "nombre": "R15 V4",
+        "modelo": "R15 V4",
+        "anio": "2026",
+        "precio": "16.100.000",
+        "imgportada": "/img/R15 V4/portada.jpg",
+        "imgmoto": "/img/R15V4/colors/color.jpg",
+        "cilindraje": "155 cc",
+        "peso": "140 kg",
+        "potencia": "18.4 Hp a 10000 rpm",
+        "torque": "14.2 Nm a 7500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "155 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "140 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1135mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1990mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/R15 V4/colors/r15-2025-black-racing.png"
+            },
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/R15 V4/colors/r15-2025-blue-racing.png"
+            }
+        ],
+
+        "data": [
+            {
+                "image": "/img/R15 V4/R15gal-2-1.jpg",
+                "title": "Tecnología Deportiva",
+                "description": "La R15 V4 es una moto deportiva con tecnología avanzada y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R15 V4/R15gal-3-1.jpg",
+                "title": "Tecnología Deportiva",
+                "description": "La R15 V4 es una moto deportiva con tecnología avanzada y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R15 V4/R15gal-5-1.jpg",
+                "title": "Tecnología Deportiva",
+                "description": "La R15 V4 es una moto deportiva con tecnología avanzada y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R15 V4/R15gal-7-1.jpg",
+                "title": "Tecnología Deportiva",
+                "description": "La R15 V4 es una moto deportiva con tecnología avanzada y un diseño aerodinámico."
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "nombre": "MT15",
+        "modelo": "MT15",
+        "anio": "2026",
+        "precio": "15.500.000",
+        "imgportada": "/img/MT15/portada.jpg",
+        "imgmoto": "/img/MT15/colors/mt15_gray.png",
+        "cilindraje": "155 cc",
+        "peso": "134 kg",
+        "potencia": "18.4 Hp a 10000 rpm",
+        "torque": "14.1 Nm a 7500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "155 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "134 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1960mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#808080",
+                "imagen": "/img/MT15/colors/mt15_gray.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/MT15/colors/mt15_negra-1.png "
+            },
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/MT15/colors/mt15_azul-1.png"
+            },
+            {
+                "color":"blanca",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/MT15/colors/mt15_temp_darkGray.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT15/MP4_6734.jpg",
+                "title": "Naked Deportiva",
+                "description": "La MT15 combina un diseño naked con un motor potente para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT15/MP4_6748.jpg",
+                "title": "Naked Deportiva",
+                "description": "La MT15 combina un diseño naked con un motor potente para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT15/MP4_6791.jpg",
+                "title": "Naked Deportiva",
+                "description": "La MT15 combina un diseño naked con un motor potente para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT15/MP4_6796.jpg",
+                "title": "Naked Deportiva",
+                "description": "La MT15 combina un diseño naked con un motor potente para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "nombre": "MT03",
+        "modelo": "MT03",
+        "anio": "2026",
+        "precio": "29.500.000",
+        "imgportada": "/img/MT03/portada.jpg",
+        "imgmoto": "/img/MT03/colors/color.jpg",
+        "cilindraje": "321 cc",
+        "peso": "168 kg",
+        "potencia": "42 Hp a 10750 rpm",
+        "torque": "29.6 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "321 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "168 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2090mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/MT03/colors/MT03_2024_AZUL-1.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/MT03/colors/MT03_2024_NEGRa.png"
+            },
+            {
+                "color":"cian",
+                "codigo": "#00FFFF",
+                "imagen": "/img/MT03/colors/MT03_2024_CYAN.png"
+            }
+        ],    
+        "data": [
+            {
+                "image": "/img/MT03/frente.jpg",
+                "title": "Diseño Agresivo",
+                "description": "La MT03 ofrece un diseño agresivo y un rendimiento potente para los amantes de las naked."
+            },
+            {
+                "image": "/img/MT03/frente.jpg",
+                "title": "Diseño Agresivo",
+                "description": "La MT03 ofrece un diseño agresivo y un rendimiento potente para los amantes de las naked."
+            },
+            {
+                "image": "/img/MT03/frente.jpg",
+                "title": "Diseño Agresivo",
+                "description": "La MT03 ofrece un diseño agresivo y un rendimiento potente para los amantes"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "nombre": "MT07",
+        "modelo": "MT07",
+        "anio": "2025",
+        "precio": "56.000.000",
+        "imgportada": "/img/MT07/portada.jpg",
+        "imgmoto": "/img/MT07/colors/mt07_griss.png",
+        "cilindraje": "689 cc",
+        "peso": "183 kg",
+        "potencia": "74.8 Hp a 9000 rpm",
+        "torque": "68 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "689 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "183 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "805mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2075mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/MT07/colors/mt07_griss.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/MT07/colors/mt07_gris-1.png"
+            },
+            {   
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/MT07/colors/mt07_azul.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT07/componentes-mt07-22-3-e1739824524763-1.jpg",
+                "title": "Potencia y Control",
+                "description": "La MT07 es conocida por su motor potente y su manejo ágil, ideal para la ciudad y la carretera."
+            },
+            {
+                "image": "/img/MT07/componentes-mt07-22-3-e17398245247631.jpg",
+                "title": "Potencia y Control",
+                "description": "La MT07 es conocida por su motor potente y su manejo ágil, ideal para la ciudad y la carretera."
+            },
+            {
+                "image": "/img/MT07/componentes-mt07-22-3-e17398245247632.jpg",
+                "title": "Potencia y Control",
+                "description": "La MT07 es conocida por su motor potente y su manejo ágil, ideal para la ciudad y la carretera."
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "nombre": "MT09",
+        "precio": "62.000.000",
+        "imgportada": "/img/MT09/portada.jpg",
+        "imgmoto": "/img/MT09/colors/color.jpg",
+        "cilindraje": "890 cc",
+        "peso": "193 kg",
+        "potencia": "117.3 Hp a 10000 rpm",
+        "torque": "93 Nm a 7000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "890 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "193 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1145mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2090mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/MT09/colors/mt09_gray.png"
+            },
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/MT09/colors/mt09_blue1.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/MT09/colors/mt09_black.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT09/carroceriamt092025.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La MT09 ofrece un motor potente y tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT09/instrumentacion.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La MT09 ofrece un motor potente y tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT09/posicionmt092025.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La MT09 ofrece un motor potente y tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+                "image": "/img/MT09/quickshift.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La MT09 ofrece un motor potente y tecnología avanzada para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "nombre": "MT10",
+        "precio": "80.000.000",
+        "imgportada": "/img/MT10 SP/portada.png",
+        "imgmoto": "/img/MT10 SP/colors/color.jpg",
+        "cilindraje": "998 cc",
+        "peso": "214 kg",
+        "potencia": "160 Hp a 11500 rpm",
+        "torque": "112 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "998 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "214 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1115mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2075mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/MT10 SP/colors/mt10sp_gris.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT10 SP/MT10SP_2.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            },
+            {
+                "image": "/img/MT10 SP/MT10SP_7.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            },
+            {
+                "image": "/img/MT10 SP/galeria.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "nombre": "MT09 SP",
+        "precio": "72.000.000",
+        "imgportada": "/img/MT09 SP/portada.jpg",
+        "imgmoto": "/img/MT09 SP/colors/mt09Sp_gris.png",
+        "cilindraje": "890 cc",
+        "peso": "194 kg",
+        "potencia": "117.3 Hp a 10000 rpm",
+        "torque": "93 Nm a 7000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "890 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "194 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1145mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2090mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/MT09 SP/colors/mt09Sp_gris.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT09 SP/mt09sp-2025-brembo.jpg",
+                "title": "Edición Especial",
+                "description": "La MT09 SP es una edición especial con componentes premium y tecnología avanzada."
+            },
+            {
+                "image": "/img/MT09 SP/mt09sp-2025-chasis.jpg",
+                "title": "Edición Especial",
+                "description": "La MT09 SP es una edición especial con componentes premium y tecnología avanzada."
+            },
+            {
+                "image": "/img/MT09 SP/mt09sp-2025-posicion.jpg",
+                "title": "Edición Especial",
+                "description": "La MT09 SP es una edición especial con componentes premium y tecnología avanzada."
+            },
+            {
+                "image": "/img/MT09 SP/mt09sp-2025-track.jpg",
+                "title": "Edición Especial",
+                "description": "La MT09 SP es una edición especial con componentes premium y tecnología avanzada."
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "nombre": "MT10 SP",
+        "precio": "94.500.000",
+        "imgportada": "/img/MT10 SP/portada.png",
+        "imgmoto": "/img/MT10 SP/colors/mt10sp_gris.png",
+        "cilindraje": "998 cc",
+        "peso": "214 kg",
+        "potencia": "160 Hp a 11500 rpm",
+        "torque": "112 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "998 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "214 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1115mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2075mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"gris",
+                "codigo": "#A9A9A9",
+                "imagen": "/img/MT10 SP/colors/mt10sp_gris.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/MT10 SP/MT10SP_2.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            },
+            {
+                "image": "/img/MT10 SP/MT10SP_7.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            },
+            {
+                "image": "/img/MT10 SP/galeria.png",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "nombre": "R1",
+        "precio": "100.000.000",
+        "imgportada": "/img/R1/portada.jpg",
+        "imgmoto": "/img/R1/colors/color.jpg",
+        "cilindraje": "998 cc",
+        "peso": "201 kg",
+        "potencia": "200 Hp a 13500 rpm",
+        "torque": "113 Nm a 11500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "998 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "201 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1135mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2075mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/R1/colors/R1-2022-COLOR_AZUL.jpg"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/R1/colors/R1-2022-COLOR_NEGRO.jpg"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/R1/R1-DET-1.jpg",
+                "title": "Superdeportiva",
+                "description": "La R1 es una superdeportiva de alto rendimiento con tecnología de carreras y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R1/R1-DET-3.jpg",
+                "title": "Superdeportiva",
+                "description": "La R1 es una superdeportiva de alto rendimiento con tecnología de carreras y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R1/R1-DET-5.jpg",
+                "title": "Superdeportiva",
+                "description": "La R1 es una superdeportiva de alto rendimiento con tecnología de carreras y un diseño aerodinámico."
+            },
+            {
+                "image": "/img/R1/R1-ESPECIFICACIONES.jpg",
+                "title": "Superdeportiva",
+                "description": "La R1 es una superdeportiva de alto rendimiento con tecnología de carreras y un diseño aerodinámico."
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "nombre": "XTZ 125",
+        "precio": "10.400.000",
+        "imgportada": "/img/XTZ 125/portada.jpg",
+        "imgmoto": "/img/XTZ 125/colors/fz125_azul.png",
+        "cilindraje": "124 cc",
+        "peso": "118 kg",
+        "potencia": "11 Hp a 7500 rpm",
+        "torque": "11 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "124 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "118 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1970mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/XTZ 125/colors/fz125_azul.png"
+            },
+            {
+                "color":"blanco",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/XTZ 125/colors/fz125_blanca.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/XTZ 125/colors/fz125_negra.png "
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/XTZ 125/YAMAHA-XTZ-BLACK-DETAIL8183.jpg ",
+                "title": "Aventura",
+                "description": "La XTZ 125 es ideal para la aventura, con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 125/YAMAHA-XTZ-BLUE-DETAIL8118.jpg ",
+                "title": "Aventura",
+                "description": "La XTZ 125 es ideal para la aventura, con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 125/YAMAHA-XTZ-BLUE-DETAIL8099.jpg ",
+                "title": "Aventura",
+                "description": "La XTZ 125 es ideal para la aventura, con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 125/bannerxtz125.png ",
+                "title": "Aventura",
+                "description": "La XTZ 125 es ideal para la aventura, con un diseño robusto y un rendimiento confiable."
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "nombre": "XTZ 150",
+        "precio": "13.000.000",
+        "imgportada": "/img/XTZ 150/xtz150_banner_priducto.jpg",
+        "imgmoto": "/img/XTZ 150/colors/xtz150_azul-1.png",
+        "cilindraje": "149 cc",
+        "peso": "131 kg",
+        "potencia": "13 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "149 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "131 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1070mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1990mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/XTZ 150/colors/xtz150_azul-1.png"
+            },
+            {
+                "color":"blanco",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/XTZ 150/colors/xtz150_blanca-1.png"
+            },
+            {
+                "color":"negra",
+                "codigo": "#000000",
+                "imagen": "/img/XTZ 150/colors/xtz150_negra-1.png "
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/XTZ 150/xtz_150_1.jpg",
+                "title": "Todo Terreno",
+                "description": "La XTZ 150 es una moto todoterreno con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 150/xtz_150_6.jpg",
+                "title": "Todo Terreno",
+                "description": "La XTZ 150 es una moto todoterreno con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 150/xtz_150_4.jpg",
+                "title": "Todo Terreno",
+                "description": "La XTZ 150 es una moto todoterreno con un diseño robusto y un rendimiento confiable."
+            },
+            {
+                "image": "/img/XTZ 150/xtz_150_3.jpg",
+                "title": "Todo Terreno",
+                "description": "La XTZ 150 es una moto todoterreno con un diseño robusto y un rendimiento confiable."
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "nombre": "XTZ 250",
+        "precio": "25.500.000",
+        "imgportada": "/img/XTZ 250/portada.jpg",
+        "imgmoto": "/img/XTZ 250/colors/xtz250_azul-2.png",
+        "cilindraje": "249 cc",
+        "peso": "151 kg",
+        "potencia": "20.6 Hp a 8000 rpm",
+        "torque": "20.1 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "249 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "151 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1130mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2100mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/XTZ 250/colors/xtz250_azul-2.png"
+            },
+            {
+                "color":"arena",
+                "codigo": "#C2B280",
+                "imagen": "/img/XTZ 250/colors/xtz250_blanca-1.png"
+            },
+            {
+                "color":"blanca",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/XTZ 250/colors/xtz250_blanca-1.png "
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/XTZ 250/xtz250_caracteristica_2.jpg",
+                "title": "Aventura Extrema",
+                "description": "La XTZ 250 es una moto todoterreno diseñada para la aventura extrema y el off-road."
+            },
+            {
+                "image": "/img/XTZ 250/xtz250_caracteristica_3.jpg",
+                "title": "Aventura Extrema",
+                "description": "La XTZ 250 es una moto todoterreno diseñada para la aventura extrema y el off-road."
+            },
+            {
+                "image": "/img/XTZ 250/xtz250_caracteristica_52.jpg",
+                "title": "Aventura Extrema",
+                "description": "La XTZ 250 es una moto todoterreno diseñada para la aventura extrema y el off-road."
+            },
+            {
+                "image": "/img/XTZ 250/xtz250_caracteristicas_1.jpg",
+                "title": "Aventura Extrema",
+                "description": "La XTZ 250 es una moto todoterreno diseñada para la aventura extrema y el off-road."
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "nombre": "TTR 50",
+        "modelo": "TTR 50",
+        "anio": "2024",
+        "precio": "7.800.000",
+        "imgportada": "/img/TTR 50/portada.jpg",
+        "imgmoto": "/img/TTR 50/colors/ttr50_2024.png",
+        "cilindraje": "49 cc",
+        "peso": "58 kg",
+        "potencia": "3.5 Hp a 7000 rpm",
+        "torque": "3.2 Nm a 5000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "49 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "58 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "735mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1450mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/TTR 50/colors/ttr50_2024.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/TTR 50/banner-home4.jpg",
+                "title": "Para Niños",
+                "description": "La TTR 50 es una moto ideal para niños, con un diseño seguro y un manejo fácil."
+            },
+            {
+                "image": "/img/TTR 50/banner-home4.jpg",
+                "title": "Para Niños",
+                "description": "La TTR 50 es una moto ideal para niños, con un diseño seguro y un manejo fácil."
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "nombre": "TTR 110",
+        "precio": "14.700.000",
+        "imgportada": "/img/TTR 110/portada.jpg",
+        "imgmoto": "/img/TTR 110/colors/color.jpg",
+        "cilindraje": "110 cc",
+        "peso": "72 kg",
+        "potencia": "7 Hp a 7500 rpm",
+        "torque": "7.5 Nm a 5500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "110 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "72 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "760mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1550mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/TTR 110/colors/ttr110_2025-1.jpg"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/TTR 110/banner-home4.jpg",
+                "title": "Aprendizaje",
+                "description": "La TTR 110 es perfecta para aprender a manejar motos off-road, con un diseño robusto y seguro."
+            },
+            {
+                "image": "/img/TTR 110/negro_caracteristicas2.jpg",
+                "title": "Aprendizaje",
+                "description": "La TTR 110 es perfecta para aprender a manejar motos off-road, con un diseño robusto y seguro."
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "nombre": "YZ125",
+        "precio": "37.000.000",
+        "imgportada": "/img/YZ125/YZ125-2-1.jpg",
+        "imgmoto": "/img/YZ125/colors/2025_YZ125_DPBSE_USA_04_YY_03.png",
+        "cilindraje": "125 cc",
+        "peso": "94 kg",
+        "potencia": "34 Hp a 12500 rpm",
+        "torque": "22 Nm a 10000 rpm",
+        "tipoMotor": "2 Tiempos, refrigerado por líquido",
+
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "125 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "94 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1295mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2135mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/YZ125/colors/2025_YZ125_DPBSE_USA_04_YY_03.png"
+            }
+        ],
+
+        "data": [
+            {
+                "image": "/img/YZ125/yz125Specs.jpg",
+                "title": "Motocross",
+                "description": "La YZ125 es una moto de motocross con un motor de 2 tiempos y un diseño ligero para competición."
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "nombre": "YZ250F",
+        "precio": "44.000.000",
+        "imgportada": "/img/YZ250F/portada.jpg",
+        "imgmoto": "/img/YZ250F/colors/2025_YZ250F_DPBSE_USA_04_YY_09.png",
+        "cilindraje": "250 cc",
+        "peso": "106 kg",
+        "potencia": "45 Hp a 12500 rpm",
+        "torque": "32 Nm a 10000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "250 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "106 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1270mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "2160mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"azul",
+                "codigo": "#0000FF",
+                "imagen": "/img/YZ250F/colors/2025_YZ250F_DPBSE_USA_04_YY_09.png"
+            }
+        ],
+        "data": [
+            {
+                "image": "/img/YZ250F/yz250FSpecs.jpg",
+                "title": "Motocross",
+                "description": "La YZ250F es una moto de motocross con un motor potente y un diseño ligero para competición."
+            },
+            {
+                "image": "/img/YZ250F/yz250Specs.jpg ",
+                "title": "Alto Rendimiento",
+                "description": "La YZ250F es una moto de motocross de alto rendimiento, diseñada para competición."
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "nombre": "NMAX",
+        "modelo": "NMAX",
+        "anio": "2026",
+        "precio": "16.500.000",
+        "imgportada": "/img/NMAX/banner_nmax2026.jpg",
+        "imgmoto": "/img/NMAX/colors/nmax_plata_2026.png",
+        "cilindraje": "155 cc",
+        "peso": "131 kg",
+        "potencia": "15 Hp a 8000 rpm",
+        "torque": "13.9 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "especificaciones": [
+            {
+                "label": "CILINDRAJE",
+                "valor": "155 cc",
+                "icono": "/img/iconos-detalles/cilindraje.svg"
+            },
+            {
+                "label": "PESO*",
+                "valor": "131 kg",
+                "icono": "/img/iconos-detalles/pesoTotal.svg"
+            },
+            {
+                "label": "ALTURA",
+                "valor": "1130mm",
+                "icono": "/img/iconos-detalles/alturaTotal.svg"
+            },
+            {
+                "label": "LARGO",
+                "valor": "1955mm",
+                "icono": "/img/iconos-detalles/distancia.svg"
+            }
+        ],
+        "colores": [
+            {
+                "color":"blanco",
+                "codigo": "#FFFFFF",
+                "imagen": "/img/NMAX/colors/nmax_blanca_2026.png"
+            },
+            {
+                "color":"negro",
+                "codigo": "#000000",
+                "imagen": "/img/NMAX/colors/nmax_negra_2026.png"
+            },
+            {
+                "color":"plata",
+                "codigo": "#c0c0c0",
+                "imagen": "/img/NMAX/colors/nmax_plata_2026.png"
+            },
+            {
+                "color":"vino",
+                "codigo": "#800000",
+                "imagen": "/img/NMAX/colors/nmax_vino_2026.png"
+            },
+            {
+                "color":"roja",
+                "codigo": "#ff0000",
+                "imagen": "/img/NMAX/colors/nmax_roja_2026.png"
+            }
+        ],
+            
+        "data": [
+            {
+                "image": "/img/NMAX/euro3nmax.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            },
+            {
+                "image": "/img/NMAX/frenosABSnmax.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            },
+            {
+                "image": "/img/NMAX/lucesnmax.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            },
+            {
+                "image": "/img/NMAX/motornmax5.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            },
+            {
+                "image": "/img/NMAX Connected/start_stop.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            },
+            {
+                "image": "/img/NMAX/vvanmax.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            }
+
+        ]
+    }
+]

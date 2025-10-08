@@ -1,0 +1,87 @@
+import PropTypes from 'prop-types';
+
+export function Bike({ moto }) {
+    return (
+        <div className="flex flex-col gap-4">
+            {/* Sección de portada */}
+            <div className="w-full">
+                <img 
+                    className="w-full object-cover md:h-[60vh]" 
+                    src={moto.imgportada} 
+                    alt={`Portada de ${moto.nombre}`} 
+                />
+            </div>
+
+            {/* Sección de información principal */}
+            <section className="flex flex-col md:flex-row items-center gap-5 md:gap-8 mx-auto px-4 md:px-0 md:max-w-5xl w-full">
+                {/* Imagen de la moto */}
+                <article className="w-full md:w-1/2 flex justify-center">
+                    <img 
+                        className="w-full md:w-4/5 max-w-xl" 
+                        src={moto.imgmoto} 
+                        alt={`Imagen de ${moto.nombre}`} 
+                    />
+                </article>
+
+                {/* Detalles de la moto */}
+                <article className="w-full md:w-1/2 flex flex-col items-center text-center md:text-left">
+                    <h1 className="text-4xl md:text-6xl font-bold uppercase text-blue-600 mb-2">
+                        {moto.nombre}
+                    </h1>
+                    <p className="text-3xl md:text-5xl font-semibold text-gray-800 mb-6">
+                        ${moto.precio}
+                    </p>
+                    
+                    <div className="w-full flex justify-center md:justify-start">
+                        <button className="bg-blue-500 hover:bg-blue-700 text-white font-medium py-3 px-8 rounded-lg 
+                            transition-colors duration-300 transform hover:scale-105">
+                            Medio de pago
+                        </button>
+                    </div>
+                </article>
+            </section>
+
+            {/* Especificaciones técnicas */}
+            <div className="bg-gray-100 w-full py-12 px-4 md:px-0">
+                <div className="mx-auto max-w-6xl">
+                    <h2 className="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-8">
+                        ESPECIFICACIONES TÉCNICAS
+                    </h2>
+                    
+                    <div className="bg-white rounded-xl shadow-lg p-6 md:p-8">
+                        <table className="w-full">
+                            <tbody className="divide-y divide-gray-200">
+                                {[
+                                    ['Clíindraje', moto.cilindraje],
+                                    ['Peso (con aceite y tanque de gasolina lleno)', moto.peso],
+                                    ['Potencia Máxima', moto.potencia],
+                                    ['Torque máximo', moto.torque],
+                                    ['Tipo de motor', moto.tipoMotor],
+                                ].map(([label, value]) => (
+                                    <tr key={label} className="hover:bg-gray-50 transition-colors">
+                                        <td className="py-4 px-2 md:px-4 font-medium text-gray-700">{label}</td>
+                                        <td className="py-4 px-2 md:px-4 text-gray-600">{value}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
+
+Bike.propTypes = {
+    moto: PropTypes.shape({
+        nombre: PropTypes.string.isRequired,
+        precio: PropTypes.string.isRequired,
+        imgportada: PropTypes.string.isRequired,
+        imgmoto: PropTypes.string.isRequired,
+        cilindraje: PropTypes.string.isRequired,
+        peso: PropTypes.string.isRequired,
+        potencia: PropTypes.string.isRequired,
+        torque: PropTypes.string.isRequired,
+        tipoMotor: PropTypes.string.isRequired,
+    }).isRequired,
+};

@@ -1,0 +1,41 @@
+{
+    "automaticas": [
+      {"id": 27, "nombre": "NMAX 2026", "precio": 16500000, "imgmoto": "/img/NMAX/colors/nmax_plata_2026.png"},
+      {"id": 4, "nombre": "NMAX", "precio": 16100000, "imgmoto": "/img/NMAX Connected/colors/nmax_negra-1.png"},
+      {"id": 2, "nombre": "Crypton Fi", "precio": 8400000, "imgmoto": "/img/Crypton Fi/colors/crypton_2025_negra.png"},
+      {"id": 3, "nombre": "Aerox", "precio": 12700000, "imgmoto": "/img/Aerox/colors/Aerox155_gris-1.png"},
+      {"id": 5, "nombre": "XMAX", "precio": 34000000, "imgmoto": "/img/XMAX/colors/xmax_redish_2025.png"},
+      {"id": 6, "nombre": "T-MAX Tech Max", "precio": 75000000, "imgmoto": "/img/T-MAX Tech Max/colors/tmax_2023_verde.png"}
+    ],
+    "urbanas": [
+      {"id": 8, "nombre": "YCZ 110", "precio": 6800000, "imgmoto": "/img/YCZ 110/colors/ycz_negraAzul.png"},
+      {"id": 9, "nombre": "YBR-Z 125", "precio": 8400000, "imgmoto": "/img/YBR-Z 125/colors/TACH3522-e1739476070652.png"},
+      {"id": 10, "nombre": "SZRR 150", "precio": 9700000, "imgmoto": "/img/SZRR 150/colors/szrr_darkgray.png"},
+      {"id": 1, "nombre": "FZ 3.0", "precio": 11700000, "imgmoto": "/img/FZ15/colors/fz15v3_darkgray.png"},
+      {"id": 7, "nombre": "FZ25", "precio": 14700000, "imgmoto": "/img/FZ25/colors/fz25_azul.png"}
+    ],
+    "deportivas": [
+      {"id": 11, "nombre": "R15 V4", "precio": 16100000, "imgmoto": "/img/R15 V4/colors/r15-2025-black-racing.png"},
+      {"id": 12, "nombre": "MT15", "precio": 15500000, "imgmoto": "/img/MT15/colors/mt15_negra-1.png"},
+      {"id": 13, "nombre": "MT03", "precio": 29500000, "imgmoto": "/img/MT03/colors/MT03_2024_CYAN.png"},
+      {"id": 14, "nombre": "MT07", "precio": 56000000, "imgmoto": "/img/MT07/colors/mt07_griss.png"},
+      {"id": 15, "nombre": "MT09", "precio": 62000000, "imgmoto": "/img/MT09/colors/mt09_gray.png"},
+      {"id": 16, "nombre": "MT10", "precio": 80000000, "imgmoto": "/img/MT10 SP/colors/mt10sp_gris.png"}
+    ],
+    "todoterreno": [
+      {"id": 20, "nombre": "XTZ 125", "precio": 10400000, "imgmoto": "/img/XTZ 125/colors/fz125_azul.png"},
+      {"id": 21, "nombre": "XTZ 150", "precio": 13000000, "imgmoto": "/img/XTZ 150/colors/xtz150_azul-1.png " },
+      {"id": 22, "nombre": "XTZ 250", "precio": 25500000, "imgmoto": "/img/XTZ 250/colors/xtz250_azul-2.png"}
+    ],
+    "motocross": [
+      {"id": 23, "nombre": "TTR 50", "precio": 7800000, "imgmoto": "/img/TTR 50/colors/ttr50_2024.png"},
+      {"id": 24, "nombre": "TTR 110", "precio": 14700000, "imgmoto": "/img/TTR 110/colors/ttr110_2025-1.jpg"},
+      {"id": 25, "nombre": "YZ125", "precio": 37000000, "imgmoto": "/img/YZ125/colors/2025_YZ125_DPBSE_USA_04_YY_03.png"},
+      {"id": 26, "nombre": "YZ250F", "precio": 44000000, "imgmoto": "/img/YZ250F/colors/2025_YZ250F_DPBSE_USA_04_YY_09.png"}
+    ],
+    "especiales": [
+      {"id": 17, "nombre": "MT09 SP", "precio": 72000000, "imgmoto": "/img/MT09 SP/colors/mt09Sp_gris.png"},
+      {"id": 18, "nombre": "MT10 SP", "precio": 94500000, "imgmoto": "/img/MT10 SP/colors/mt10sp_gris.png"},
+      {"id": 19, "nombre": "R1", "precio": 100000000, "imgmoto": "/img/R1/colors/R1-2022-COLOR_AZUL.jpg"}
+    ]
+  }

@@ -1,0 +1,550 @@
+[
+    {
+        "id": 1,
+        "nombre": "FZ 3.0",
+        "precio": 11300000,
+        "imgportada": "/img/FZ15/portada.jpg",
+        "imgmoto": "/img/FZ15/colors/fz15v3_darkgray.png",
+        "cilindraje": "149 cc",
+        "peso": "137 kg",
+        "potencia": "13 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/FZ15/toma-de-aire.jpg",
+                "title": "MENOS EMISIONES",
+                "description": "Esta norma es un estándar internacional que evalúa las emisiones de gases de los vehículos en movimiento. Este procedimiento fue desarrollado para reducir la contaminación de los vehículos automotores. La FZ VERSION 3.0 es más amigable con el medio ambiente."
+            },
+            {
+                "image": "/img/FZ15/sensor.jpg",
+                "title": "BLUE CORE",
+                "description": "Los motores Yamaha con BLUE CORE incorporan novedades energéticas, reduciendo el consumo de combustible y las emisiones contaminantes."
+            },
+            {
+                "image": "/img/FZ15/bluecore.jpg",
+                "title": "Fuel injection",
+                "description": "Sistema electrónico que suministra de manera precisa, el combustible que requiere el motor, según sus necesidades, esto permite: Un consumo eficiente del combustible. Buena respuesta al acelerar. Emisiones más limpias. Fácil encendido. Mínimo mantenimiento. Buen funcionamiento, en cualquier lugar del país."
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "nombre": "Crypton Fi",
+        "precio": 5000000,
+        "imgportada": "/img/Crypton Fi/portada.jpg",
+        "imgmoto": "/img/Crypton Fi/colors/crypton_2025_negra.png",
+        "cilindraje": "114 cc",
+        "peso": "96 kg",
+        "potencia": "8.6 Hp a 7000 rpm",
+        "torque": "9.5 Nm a 5500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/Crypton Fi/rines-1.jpg",
+                "title": "Rines de aleación",
+                "description": "Sus nuevos rines de aleación de aluminio son más livianos y proveen un manejo ágil."
+            },
+            {
+                "image": "/img/Crypton Fi/tablero-cryptonFI.jpg",
+                "title": "TABLERO CON INDICADOR DE MARCHA",
+                "description": "La Crypton FI viene con un nuevo diseño de tablero, el cual facilita la lectura, e incluye un indicador de marcha engranada."
+            },
+            {
+                "image": "/img/Crypton Fi/euro3.jpg",
+                "title": "FUEL INJECTION",
+                "description": "Este sistema electrónico suministra de manera precisa el combustible que requiere el motor según sus necesidades. Produce un consumo eficiente del combustible, buena respuesta al acelerar, emisiones más limpias, fácil encendido, mínimo mantenimiento y un funcionamiento consistente en cualquier altura."
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "nombre": "Aerox",
+        "precio": 10000000,
+        "imgportada": "/img/Aerox/portada.jpg",
+        "imgmoto": "/img/Aerox/colors/Aerox155_gris-1.png",
+        "cilindraje": "155 cc",
+        "peso": "125 kg",
+        "potencia": "15 Hp a 8000 rpm",
+        "torque": "13.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/Aerox/Yamaha_AEROX_caracteristica1-e1739464429412.jpg",
+                "title": "Diseño Deportivo",
+                "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica2-e1739464362604.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica5-e1739464405440.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            },
+            {
+              "image": "/img/Aerox/Yamaha_AEROX_caracteristica6-e1739464416719.jpg",
+              "title": "Diseño Deportivo",
+              "description": "La Aerox combina un diseño deportivo con tecnología avanzada para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "nombre": "NMAX",
+        "precio": 12000000,
+        "imgportada": "/img/NMAXConnected/portada.jpg",
+        "imgmoto": "/img/NMAXConnected/colors/color.jpg",
+        "cilindraje": "155 cc",
+        "peso": "130 kg",
+        "potencia": "15 Hp a 8000 rpm",
+        "torque": "13.9 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/NMAXConnected/tecnologia-conectada.jpg",
+                "title": "Tecnología Conectada",
+                "description": "La NMAX Connected ofrece tecnología avanzada para una experiencia de conducción inteligente."
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "nombre": "XMAX",
+        "precio": 20000000,
+        "imgportada": "/img/XMAX/portada.jpg",
+        "imgmoto": "/img/XMAX/colors/xmax_redish_2025.png",
+        "cilindraje": "292 cc",
+        "peso": "179 kg",
+        "potencia": "28 Hp a 7250 rpm",
+        "torque": "29 Nm a 5750 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/XMAX/maxi-scooter.jpg",
+                "title": "Maxi Scooter",
+                "description": "La XMAX es una maxi scooter diseñada para ofrecer comodidad y rendimiento en viajes largos."
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "nombre": "T-MAX Tech Max",
+        "precio": 35000000,
+        "imgportada": "/img/TMAXTechMax/portada.jpg",
+        "imgmoto": "/img/T-MAX Tech Max/colors/tmax_2023_verde.png",
+        "cilindraje": "530 cc",
+        "peso": "220 kg",
+        "potencia": "47 Hp a 6750 rpm",
+        "torque": "53 Nm a 5250 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/TMAXTechMax/tecnologia-avanzada.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La T-MAX Tech Max es la máxima expresión de tecnología y rendimiento en scooters."
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "nombre": "FZ25",
+        "precio": 15000000,
+        "imgportada": "/img/FZ25/portada.jpg",
+        "imgmoto": "/img/FZ25/colors/color.jpg",
+        "cilindraje": "249 cc",
+        "peso": "148 kg",
+        "potencia": "20.6 Hp a 8000 rpm",
+        "torque": "20.1 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/FZ25/potencia-estilo.jpg",
+                "title": "Potencia y Estilo",
+                "description": "La FZ25 combina un diseño agresivo con un motor potente para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "nombre": "YCZ 110",
+        "precio": 4500000,
+        "imgportada": "/img/YCZ110/portada.jpg",
+        "imgmoto": "/img/YCZ110/colors/color.jpg",
+        "cilindraje": "110 cc",
+        "peso": "98 kg",
+        "potencia": "7.5 Hp a 7500 rpm",
+        "torque": "8.2 Nm a 5000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/YCZ110/eficiencia-urbana.jpg",
+                "title": "Eficiencia Urbana",
+                "description": "La YCZ 110 es ideal para la ciudad, con un consumo eficiente de combustible y un diseño compacto."
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "nombre": "YBR-Z 125",
+        "precio": 6000000,
+        "imgportada": "/img/YBRZ125/portada.jpg",
+        "imgmoto": "/img/YBRZ125/colors/color.jpg",
+        "cilindraje": "125 cc",
+        "peso": "118 kg",
+        "potencia": "10.5 Hp a 8000 rpm",
+        "torque": "9.6 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/YBRZ125/estilo-joven.jpg",
+                "title": "Estilo Joven",
+                "description": "La YBR-Z 125 combina un diseño moderno con un rendimiento ágil para los jóvenes urbanos."
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "nombre": "SZRR 150",
+        "precio": 8500000,
+        "imgportada": "/img/SZRR150/portada.jpg",
+        "imgmoto": "/img/SZRR150/colors/color.jpg",
+        "cilindraje": "150 cc",
+        "peso": "130 kg",
+        "potencia": "12.5 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/SZRR150/deportividad.jpg",
+                "title": "Deportividad",
+                "description": "La SZRR 150 ofrece un diseño deportivo y un rendimiento ágil para los amantes de la velocidad."
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "nombre": "R15 V4",
+        "precio": 18000000,
+        "imgportada": "/img/R15V4/portada.jpg",
+        "imgmoto": "/img/R15V4/colors/color.jpg",
+        "cilindraje": "155 cc",
+        "peso": "142 kg",
+        "potencia": "18.4 Hp a 10000 rpm",
+        "torque": "14.2 Nm a 7500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/R15V4/tecnologia-deportiva.jpg",
+                "title": "Tecnología Deportiva",
+                "description": "La R15 V4 es una moto deportiva con tecnología avanzada y un diseño aerodinámico."
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "nombre": "MT15",
+        "precio": 12500000,
+        "imgportada": "/img/MT15/portada.jpg",
+        "imgmoto": "/img/MT15/colors/color.jpg",
+        "cilindraje": "155 cc",
+        "peso": "138 kg",
+        "potencia": "18.4 Hp a 10000 rpm",
+        "torque": "14.1 Nm a 7500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT15/naked-deportiva.jpg",
+                "title": "Naked Deportiva",
+                "description": "La MT15 combina un diseño naked con un motor potente para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "nombre": "MT03",
+        "precio": 22000000,
+        "imgportada": "/img/MT03/portada.jpg",
+        "imgmoto": "/img/MT03/colors/color.jpg",
+        "cilindraje": "321 cc",
+        "peso": "168 kg",
+        "potencia": "42 Hp a 10750 rpm",
+        "torque": "29.6 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT03/diseno-agresivo.jpg",
+                "title": "Diseño Agresivo",
+                "description": "La MT03 ofrece un diseño agresivo y un rendimiento potente para los amantes de las naked."
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "nombre": "MT07",
+        "precio": 30000000,
+        "imgportada": "/img/MT07/portada.jpg",
+        "imgmoto": "/img/MT07/colors/color.jpg",
+        "cilindraje": "689 cc",
+        "peso": "184 kg",
+        "potencia": "74.8 Hp a 9000 rpm",
+        "torque": "68 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT07/potencia-control.jpg",
+                "title": "Potencia y Control",
+                "description": "La MT07 es conocida por su motor potente y su manejo ágil, ideal para la ciudad y la carretera."
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "nombre": "MT09",
+        "precio": 40000000,
+        "imgportada": "/img/MT09/portada.jpg",
+        "imgmoto": "/img/MT09/colors/color.jpg",
+        "cilindraje": "847 cc",
+        "peso": "193 kg",
+        "potencia": "117.3 Hp a 10000 rpm",
+        "torque": "93 Nm a 7000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT09/tecnologia-avanzada.jpg",
+                "title": "Tecnología Avanzada",
+                "description": "La MT09 ofrece un motor potente y tecnología avanzada para una experiencia de conducción emocionante."
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "nombre": "MT10",
+        "precio": 50000000,
+        "imgportada": "/img/MT10/portada.jpg",
+        "imgmoto": "/img/MT10/colors/color.jpg",
+        "cilindraje": "998 cc",
+        "peso": "210 kg",
+        "potencia": "160 Hp a 11500 rpm",
+        "torque": "112 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT10/super-naked.jpg",
+                "title": "Super Naked",
+                "description": "La MT10 es una super naked con un motor de alta potencia y un diseño agresivo."
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "nombre": "MT09 SP",
+        "precio": 45000000,
+        "imgportada": "/img/MT09SP/portada.jpg",
+        "imgmoto": "/img/MT09SP/colors/color.jpg",
+        "cilindraje": "847 cc",
+        "peso": "193 kg",
+        "potencia": "117.3 Hp a 10000 rpm",
+        "torque": "93 Nm a 7000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT09SP/edicion-especial.jpg",
+                "title": "Edición Especial",
+                "description": "La MT09 SP es una edición especial con componentes premium y tecnología avanzada."
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "nombre": "MT10 SP",
+        "precio": 55000000,
+        "imgportada": "/img/MT10SP/portada.jpg",
+        "imgmoto": "/img/MT10SP/colors/color.jpg",
+        "cilindraje": "998 cc",
+        "peso": "210 kg",
+        "potencia": "160 Hp a 11500 rpm",
+        "torque": "112 Nm a 9000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/MT10SP/edicion-premium.jpg",
+                "title": "Edición Premium",
+                "description": "La MT10 SP es una edición premium con componentes de alta gama y un rendimiento excepcional."
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "nombre": "R1",
+        "precio": 70000000,
+        "imgportada": "/img/R1/portada.jpg",
+        "imgmoto": "/img/R1/colors/color.jpg",
+        "cilindraje": "998 cc",
+        "peso": "201 kg",
+        "potencia": "200 Hp a 13500 rpm",
+        "torque": "113 Nm a 11500 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/R1/superdeportiva.jpg",
+                "title": "Superdeportiva",
+                "description": "La R1 es una superdeportiva de alto rendimiento con tecnología de carreras y un diseño aerodinámico."
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "nombre": "XTZ 125",
+        "precio": 7000000,
+        "imgportada": "/img/XTZ125/portada.jpg",
+        "imgmoto": "/img/XTZ125/colors/color.jpg",
+        "cilindraje": "124 cc",
+        "peso": "119 kg",
+        "potencia": "11 Hp a 7500 rpm",
+        "torque": "11 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/XTZ125/aventura.jpg",
+                "title": "Aventura",
+                "description": "La XTZ 125 es ideal para la aventura, con un diseño robusto y un rendimiento confiable."
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "nombre": "XTZ 150",
+        "precio": 9000000,
+        "imgportada": "/img/XTZ150/portada.jpg",
+        "imgmoto": "/img/XTZ150/colors/color.jpg",
+        "cilindraje": "149 cc",
+        "peso": "126 kg",
+        "potencia": "13 Hp a 8000 rpm",
+        "torque": "12.8 Nm a 6000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/XTZ150/todo-terreno.jpg",
+                "title": "Todo Terreno",
+                "description": "La XTZ 150 es una moto todoterreno con un diseño robusto y un rendimiento confiable."
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "nombre": "XTZ 250",
+        "precio": 15000000,
+        "imgportada": "/img/XTZ250/portada.jpg",
+        "imgmoto": "/img/XTZ250/colors/color.jpg",
+        "cilindraje": "249 cc",
+        "peso": "147 kg",
+        "potencia": "20.6 Hp a 8000 rpm",
+        "torque": "20.1 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/XTZ250/aventura-extrema.jpg",
+                "title": "Aventura Extrema",
+                "description": "La XTZ 250 es una moto todoterreno diseñada para la aventura extrema y el off-road."
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "nombre": "TTR 50",
+        "precio": 5000000,
+        "imgportada": "/img/TTR50/portada.jpg",
+        "imgmoto": "/img/TTR50/colors/color.jpg",
+        "cilindraje": "49 cc",
+        "peso": "54 kg",
+        "potencia": "3.5 Hp a 7000 rpm",
+        "torque": "3.2 Nm a 5000 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/TTR50/para-ninos.jpg",
+                "title": "Para Niños",
+                "description": "La TTR 50 es una moto ideal para niños, con un diseño seguro y un manejo fácil."
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "nombre": "TTR 110",
+        "precio": 6500000,
+        "imgportada": "/img/TTR110/portada.jpg",
+        "imgmoto": "/img/TTR110/colors/color.jpg",
+        "cilindraje": "110 cc",
+        "peso": "75 kg",
+        "potencia": "7 Hp a 7500 rpm",
+        "torque": "7.5 Nm a 5500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/TTR110/aprendizaje.jpg",
+                "title": "Aprendizaje",
+                "description": "La TTR 110 es perfecta para aprender a manejar motos off-road, con un diseño robusto y seguro."
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "nombre": "YZ125",
+        "precio": 20000000,
+        "imgportada": "/img/YZ125/portada.jpg",
+        "imgmoto": "/img/YZ125/colors/color.jpg",
+        "cilindraje": "124 cc",
+        "peso": "84 kg",
+        "potencia": "34 Hp a 12500 rpm",
+        "torque": "22 Nm a 10000 rpm",
+        "tipoMotor": "2 Tiempos, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/YZ125/motocross.jpg",
+                "title": "Motocross",
+                "description": "La YZ125 es una moto de motocross con un motor de 2 tiempos y un diseño ligero para competición."
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "nombre": "YZ250F",
+        "precio": 25000000,
+        "imgportada": "/img/YZ250F/portada.jpg",
+        "imgmoto": "/img/YZ250F/colors/color.jpg",
+        "cilindraje": "249 cc",
+        "peso": "104 kg",
+        "potencia": "45 Hp a 12500 rpm",
+        "torque": "32 Nm a 10000 rpm",
+        "tipoMotor": "4 Tiempos DOHC, refrigerado por líquido",
+        "data": [
+            {
+                "image": "/img/YZ250F/alto-rendimiento.jpg",
+                "title": "Alto Rendimiento",
+                "description": "La YZ250F es una moto de motocross de alto rendimiento, diseñada para competición."
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "nombre": "FZ25",
+        "precio": 15000000,
+        "imgportada": "/img/FZ25/portada.jpg",
+        "imgmoto": "/img/FZ25/colors/color.jpg",
+        "cilindraje": "249 cc",
+        "peso": "148 kg",
+        "potencia": "20.6 Hp a 8000 rpm",
+        "torque": "20.1 Nm a 6500 rpm",
+        "tipoMotor": "4 Tiempos SOHC, refrigerado por aire",
+        "data": [
+            {
+                "image": "/img/FZ25/potencia-estilo.jpg",
+                "title": "Potencia y Estilo",
+                "description": "La FZ25 combina un diseño agresivo con un motor potente para una experiencia de conducción emocionante."
+            }
+        ]
+    }
+]

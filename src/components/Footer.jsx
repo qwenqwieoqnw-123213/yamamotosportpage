@@ -27,7 +27,10 @@ const Footer = () => {
               className="w-36 mb-4"
             />
             <p className="text-sm text-gray-400">
-              &copy; {new Date().getFullYear()} YamahaMotoSports. Todos los derechos reservados 
+              &copy; {new Date().getFullYear()} YamahaMotoSports. Todos los derechos reservados. 
+            </p>
+            <p className="text-sm text-gray-400">
+              Distribuidor autorizado Yamaha.
             </p>
           </div>
 

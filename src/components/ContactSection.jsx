@@ -21,8 +21,8 @@ const ContactSection = () => {
           </div>
           
           <div className="text-center">
-            <p className="text-gray-600">contact@yamaha-motosport.com</p>
-            <p className="text-gray-600">ventas@yamaha-motosport.com</p>
+            <p className="text-gray-600">contact@yamaha-motosports.com</p>
+            <p className="text-gray-600">ventas@yamaha-motosports.com</p>
           </div>
         </div>
       </section>
